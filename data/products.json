@@ -1,5 +1,45 @@
 [
   {
+    "id": 1797821118386,
+    "name": "Sparta Maleta de ferramentas kit com 129 peças",
+    "description": "Kit completo com 129 peças: Inclui chaves, soquetes, alicates, chaves de fenda e muito mais, oferecendo um kit de ferramentas completo para reparos no dia a dia.",
+    "image": "https://m.media-amazon.com/images/I/61ZmjmMLsRL._AC_UF894,1000_QL80_.jpg",
+    "price": 67,
+    "oldPrice": 140,
+    "category": "Casa",
+    "store": "Amazon",
+    "storeClass": "amazon",
+    "url": "https://link.amazon/B0a2zaVUE",
+    "badge": "Oferta verificada",
+    "installment": "Consulte as condições na loja",
+    "publishedAt": "2026-12-21T02:45:18.386Z",
+    "asin": "",
+    "amazonUpdatedAt": "",
+    "importSource": "Página da loja",
+    "availability": "",
+    "featured": true
+  },
+  {
+    "id": 1797820948455,
+    "name": "Furadeira e Parafusadeira Sem Fio 48V com 2 Baterias Recarregáveis, Maleta e Kit de Acessó",
+    "description": "2 BATERIAS 48V: Acompanha duas baterias recarregáveis de 48V, permitindo alternar entre elas e ter mais praticidade durante seus projetos.",
+    "image": "https://m.media-amazon.com/images/I/51pASlx-xnL._SR600%2c315_PIWhiteStrip.jpg",
+    "price": 104,
+    "oldPrice": 159,
+    "category": "Casa",
+    "store": "Amazon",
+    "storeClass": "amazon",
+    "url": "https://link.amazon/B02iCvjGG",
+    "badge": "Oferta verificada",
+    "installment": "Consulte as condições na loja",
+    "publishedAt": "2026-12-21T02:42:28.456Z",
+    "asin": "",
+    "amazonUpdatedAt": "",
+    "importSource": "Página da loja",
+    "availability": "",
+    "featured": false
+  },
+  {
     "id": 1797817598231,
     "name": "Amazon Fire TV Stick HD (modelo mais recente), Controle Remoto por Voz com Alexa, alimenta",
     "description": "Evolua sua TV instantaneamente – O Fire TV Stick HD é nosso streaming stick HD mais rápido até agora, com uma navegação simplificada que leva você direto ao seu entretenimento.",
@@ -16,7 +56,8 @@
     "asin": "",
     "amazonUpdatedAt": "",
     "importSource": "Página da loja",
-    "availability": ""
+    "availability": "",
+    "featured": false
   },
   {
     "id": 1797817317974,
@@ -35,7 +76,8 @@
     "asin": "",
     "amazonUpdatedAt": "",
     "importSource": "Página da loja",
-    "availability": ""
+    "availability": "",
+    "featured": false
   },
   {
     "id": 1797213866186,
@@ -54,7 +96,8 @@
     "asin": "",
     "amazonUpdatedAt": "",
     "importSource": "Página da loja",
-    "availability": ""
+    "availability": "",
+    "featured": false
   },
   {
     "id": 1797213210771,
@@ -73,7 +116,8 @@
     "asin": "",
     "amazonUpdatedAt": "",
     "importSource": "Página da loja",
-    "availability": ""
+    "availability": "",
+    "featured": false
   },
   {
     "id": 1796953318120,
@@ -92,7 +136,8 @@
     "asin": "",
     "amazonUpdatedAt": "",
     "importSource": "Página da loja",
-    "availability": ""
+    "availability": "",
+    "featured": false
   },
   {
     "id": 1796952630583,
@@ -111,7 +156,8 @@
     "asin": "",
     "amazonUpdatedAt": "",
     "importSource": "Página da loja",
-    "availability": ""
+    "availability": "",
+    "featured": false
   },
   {
     "id": 1796952503298,
@@ -130,7 +176,8 @@
     "asin": "",
     "amazonUpdatedAt": "",
     "importSource": "Página da loja",
-    "availability": ""
+    "availability": "",
+    "featured": false
   },
   {
     "id": 1796952437425,
@@ -149,7 +196,8 @@
     "asin": "",
     "amazonUpdatedAt": "",
     "importSource": "Página da loja",
-    "availability": ""
+    "availability": "",
+    "featured": false
   },
   {
     "id": 1796952328725,
@@ -168,7 +216,8 @@
     "asin": "",
     "amazonUpdatedAt": "",
     "importSource": "Página da loja",
-    "availability": ""
+    "availability": "",
+    "featured": false
   },
   {
     "id": 1796679876060,
@@ -187,7 +236,8 @@
     "asin": "",
     "amazonUpdatedAt": "",
     "importSource": "Página da loja",
-    "availability": ""
+    "availability": "",
+    "featured": false
   },
   {
     "id": 1796679789693,
@@ -206,7 +256,8 @@
     "asin": "",
     "amazonUpdatedAt": "",
     "importSource": "Página da loja",
-    "availability": ""
+    "availability": "",
+    "featured": false
   },
   {
     "id": 1796679741792,
@@ -225,7 +276,8 @@
     "asin": "",
     "amazonUpdatedAt": "",
     "importSource": "Página da loja",
-    "availability": ""
+    "availability": "",
+    "featured": false
   },
   {
     "id": 1796679351983,
@@ -244,7 +296,8 @@
     "asin": "",
     "amazonUpdatedAt": "",
     "importSource": "Página da loja",
-    "availability": ""
+    "availability": "",
+    "featured": false
   },
   {
     "id": 1796679093196,
@@ -263,7 +316,8 @@
     "asin": "",
     "amazonUpdatedAt": "",
     "importSource": "Página da loja",
-    "availability": ""
+    "availability": "",
+    "featured": false
   },
   {
     "id": 1795797558769,
@@ -282,7 +336,8 @@
     "asin": "",
     "amazonUpdatedAt": "",
     "importSource": "Página da loja",
-    "availability": ""
+    "availability": "",
+    "featured": false
   },
   {
     "id": 1795797414064,
@@ -301,7 +356,8 @@
     "asin": "",
     "amazonUpdatedAt": "",
     "importSource": "Página da loja",
-    "availability": ""
+    "availability": "",
+    "featured": false
   },
   {
     "id": 1795794230504,
@@ -320,7 +376,8 @@
     "asin": "",
     "amazonUpdatedAt": "",
     "importSource": "Página da loja",
-    "availability": ""
+    "availability": "",
+    "featured": false
   },
   {
     "id": 1795794100533,
@@ -339,7 +396,8 @@
     "asin": "",
     "amazonUpdatedAt": "",
     "importSource": "Página da loja",
-    "availability": ""
+    "availability": "",
+    "featured": false
   },
   {
     "id": 1795726015038,
@@ -358,7 +416,8 @@
     "asin": "",
     "amazonUpdatedAt": "",
     "importSource": "Página da loja",
-    "availability": ""
+    "availability": "",
+    "featured": false
   },
   {
     "id": 1795310383424,
@@ -377,7 +436,8 @@
     "asin": "",
     "amazonUpdatedAt": "",
     "importSource": "Página da loja",
-    "availability": ""
+    "availability": "",
+    "featured": false
   },
   {
     "id": 1795310076190,
@@ -396,7 +456,8 @@
     "asin": "",
     "amazonUpdatedAt": "",
     "importSource": "Página da loja",
-    "availability": ""
+    "availability": "",
+    "featured": false
   },
   {
     "id": 1795309306308,
@@ -415,7 +476,8 @@
     "asin": "",
     "amazonUpdatedAt": "",
     "importSource": "Página da loja",
-    "availability": ""
+    "availability": "",
+    "featured": false
   },
   {
     "id": 1795307062804,
@@ -434,7 +496,8 @@
     "asin": "",
     "amazonUpdatedAt": "",
     "importSource": "Página da loja",
-    "availability": ""
+    "availability": "",
+    "featured": false
   },
   {
     "id": 1795306741227,
@@ -453,7 +516,8 @@
     "asin": "",
     "amazonUpdatedAt": "",
     "importSource": "Página da loja",
-    "availability": ""
+    "availability": "",
+    "featured": false
   },
   {
     "id": 1794789272762,
@@ -472,7 +536,8 @@
     "asin": "",
     "amazonUpdatedAt": "",
     "importSource": "Página da loja",
-    "availability": ""
+    "availability": "",
+    "featured": false
   },
   {
     "id": 1794788872544,
@@ -492,7 +557,7 @@
     "amazonUpdatedAt": "",
     "importSource": "Página da loja",
     "availability": "",
-    "featured": true
+    "featured": false
   },
   {
     "id": 1794787879070,
